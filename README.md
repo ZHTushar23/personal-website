@@ -1,6 +1,6 @@
 # Zahid Hassan Tushar — Personal Academic Website
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-4fc3f7?style=flat-square)](https://zahidhtushar.github.io)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-4fc3f7?style=flat-square)](https://zhtushar23.github.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)](LICENSE)
 
 Personal academic website for **Zahid Hassan Tushar**, PhD Candidate in Information Systems (AI/ML) at the University of Maryland Baltimore County (UMBC).
@@ -45,9 +45,9 @@ Trustworthy AI · Remote Sensing · Medical Imaging
 ### Update Contact Links
 In `index.html`, search for placeholder links and update:
 ```html
-href="mailto:zahidht@umbc.edu"
-href="https://www.linkedin.com/in/zahidhtushar/"
-href="https://github.com/zahidhtushar"
+href="mailto:ztushar1@umbc.edu"
+href="https://www.linkedin.com/in/zahid-hassan-tushar-023/"
+href="https://github.com/zhtushar23"
 ```
 
 ### Add Profile Photo
@@ -85,9 +85,9 @@ Copy a `.pub-item` block in `index.html` and update:
 
 ## 📬 Contact
 
-- Email: zahidht@umbc.edu  
+- Email: zushar1@umbc.edu  
 - Location: Baltimore, Maryland  
-- [LinkedIn](https://www.linkedin.com/in/zahidhtushar/) · [GitHub](https://github.com/zahidhtushar)
+- [LinkedIn](https://www.linkedin.com/in/zahid-hassan-tushar-023/) · [GitHub](https://github.com/zhtushar23)
 
 ---
 
