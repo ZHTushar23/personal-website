@@ -8,14 +8,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="assets/css/style_c.css"/>
-</head>
-<script>
-  const toggle = document.getElementById('theme-toggle');
-  const html = document.documentElement;
-  // Persist preference
+  <script>
+  // Put this in <head> — runs before paint
   const saved = localStorage.getItem('theme') || 'dark';
-  html.setAttribute('data-theme', saved);
-  toggle.addEventListener('click', () => {
+  document.documentElement.setAttribute('data-theme', saved);
+</script>
+</head>
+<!-- Put this before </body> -->
+<script>
+  document.getElementById('theme-toggle').addEventListener('click', () => {
+    const html = document.documentElement;
     const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     html.setAttribute('data-theme', next);
     localStorage.setItem('theme', next);
