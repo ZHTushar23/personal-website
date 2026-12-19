@@ -1,0 +1,58 @@
+﻿:root {
+  --bg:#fff; --ink:#122942; --text:#384b60; --blue:#095da8;
+  --line:#dae3ec; --wash:#eff6fe;
+}
+[data-theme=dark] {
+  color-scheme:dark;
+  --bg:#101b29; --ink:#f1f6ff; --text:#c0cede; --blue:#85c4ff;
+  --line:#324459; --wash:#192e44;
+}
+* {box-sizing:border-box}
+body {margin:0; background:var(--bg); color:var(--text); font:17px/1.65 "Segoe UI",Arial,sans-serif}
+nav,main {width:min(100% - 44px,1000px); margin:auto}
+header,article,.paper {border-bottom:1px solid var(--line)}
+nav,.links {display:flex; align-items:center; gap:28px; font-size:15px}
+nav {min-height:76px}
+a,summary {color:var(--blue); text-decoration:none; font-weight:600}
+a:hover,summary:hover {text-decoration:underline; text-underline-offset:4px}
+nav a,.paper a,strong {color:var(--ink)}
+.brand {margin-right:auto; font:bold 26px Georgia,serif; letter-spacing:-1px}
+.brand span,b,small,.p-venue,.paper a:hover {color:var(--blue)}
+button {cursor:pointer; background:none; color:var(--ink); border:1px solid var(--line); border-radius:50%; display:grid; place-items:center; width:38px; height:38px}
+.intro {display:grid; grid-template-columns:27% 1fr; gap:5%; align-items:center; margin:60px 0 34px}
+.intro img {width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:12px}
+h1,h2,h3 {color:var(--ink); line-height:1.23; margin:0}
+h1,h2 {font-family:Georgia,serif; font-weight:normal; letter-spacing:-.035em}
+h1 {font-size:clamp(36px,4.6vw,54px); margin-bottom:6px}
+h1 span {font-size:.58em; letter-spacing:0}
+p {margin:14px 0}
+.links {gap:8px 22px; flex-wrap:wrap}
+aside {padding:16px 24px; background:var(--wash); border-left:3px solid var(--blue)}
+aside a {margin-left:10px; white-space:nowrap}
+section {padding-top:52px}
+h2 {font-size:36px; margin-bottom:22px}
+h3 {font-size:21px; margin:26px 0 6px}
+article {display:grid; grid-template-columns:31% 1fr; gap:5%; align-items:center; padding:10px 0 28px; margin-bottom:22px; font-size:16px}
+article img {display:block; width:100%; border:1px solid var(--line); border-radius:8px; padding:6px; background:white}
+small {font-size:13px; font-weight:700; letter-spacing:.06em; text-transform:uppercase}
+article h3,.paper h3 {margin:6px 0; line-height:1.38}
+.paper {padding:16px 0; font-size:15px}
+.paper h3 {font-size:18px}
+summary {cursor:pointer; margin-top:20px}
+ul {padding-left:20px}
+li {margin-bottom:7px}
+#contact {margin:40px 0 65px; border-top:1px solid var(--line); padding-top:32px}
+@media(max-width:760px) {
+  body {font-size:16px}
+  nav {flex-wrap:wrap; justify-content:space-between; gap:12px 6px; padding:14px 0; font-size:14px}
+  nav:after {content:""; width:100%; order:-1}
+  .brand,button {order:-2}
+  .intro,article {display:block}
+  .intro {margin-top:30px}
+  .intro img {width:146px; aspect-ratio:1; margin-bottom:15px}
+  article img {max-width:380px; margin:0 auto 18px}
+  aside {padding:14px}
+  aside a {display:block; margin:5px 0 0}
+  section {padding-top:36px}
+  h2 {font-size:31px}
+}

@@ -1,461 +1,148 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Zahid Hassan Tushar, PhD — AI/ML Researcher</title>
-  <meta name="description" content="PhD in Information Systems (AI/ML), UMBC. Foundation Models, Geospatial AI, Trustworthy ML."/>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="assets/css/style_c.css"/>
-  <!-- Theme init: runs before paint to avoid flash -->
-  <script>
-    const saved = localStorage.getItem('theme') || 'dark';
-    document.documentElement.setAttribute('data-theme', saved);
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zahid Hassan Tushar, PhD | Foundation models and AI for science</title>
+<meta name="description" content="Zahid Hassan Tushar, ORISE postdoctoral fellow at the FDA. Research in hyperspectral foundation models, Earth observation and reliable medical AI.">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme
+  document.querySelector('#theme')?.setAttribute('aria-pressed', theme === 'dark')
+}
+try { setTheme(localStorage.getItem('theme') || 'light') } catch {}
+</script>
 </head>
-<body>
-  
-  <!-- NAV -->
-  <nav id="nav">
-    <div class="nav-inner">
-      <span class="nav-logo">Z.H.T</span>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#teaching">Teaching</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
-      <button id="theme-toggle" aria-label="Toggle theme">
-  <span class="icon-dark">☀</span>
-  <span class="icon-light">☾</span>
-</button>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-grid">
-      <div class="hero-text">
-        <p class="hero-label">PhD in Information Systems (AI/ML) · UMBC · Baltimore, MD</p>
-        <h1 class="hero-name">Zahid<br/>Hassan<br/>Tushar</h1>
-        <p class="hero-tagline">Building foundation models that make Earth observation more efficient.</p>
-        <div class="hero-cta">
-          <a href="#research" class="btn btn-primary">View Research</a>
-          <a href="assets/CV_Zahid_Hassan_Tushar.pdf" class="btn btn-outline" target="_blank">Download CV</a>
-        </div>
-        <div class="hero-links">
-          <a href="mailto:ztushar1@umbc.edu" title="Email">✉</a>
-          <a href="https://www.linkedin.com/in/zahid-hassan-tushar-023/" target="_blank" title="LinkedIn">in</a>
-          <a href="https://github.com/ZHTushar23" target="_blank" title="GitHub">⌥</a>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <div class="orbital-ring ring-1"></div>
-        <div class="orbital-ring ring-2"></div>
-        <div class="orbital-ring ring-3"></div>
-        <img src="assets/img/profile.jpg" alt="Zahid Hassan Tushar" class="hero-photo"/>
-        <div class="data-particles" id="particles"></div>
-      </div>
-    </div>
-    <div class="hero-scroll">scroll ↓</div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="section-inner">
-      <div class="about-grid">
-        <div class="about-meta">
-          <span class="section-num">01</span>
-          <h2 class="section-title">About</h2>
-        </div>
-        <div class="about-content">
-          <p class="about-lead">I completed my PhD in Information Systems (AI/ML) at the University of Maryland, Baltimore County, where I worked at the intersection of foundation models, geospatial intelligence, and trustworthy AI.</p>
-          <p>My research develops parameter-efficient, physics-informed architectures for high-dimensional satellite data — with applications in atmospheric cloud and aerosol property retrieval from NASA's PACE mission. I am actively seeking <strong>Postdoctoral</strong> and <strong>Assistant Professor</strong> positions starting 2026.</p>
-
-          <div class="interest-tags">
-            <span>Foundation Models</span>
-            <span>Generative AI</span>
-            <span>Self-Supervised Learning</span>
-            <span>Multimodal Learning</span>
-            <span>Remote Sensing</span>
-            <span>Trustworthy AI</span>
-            <span>Medical Imaging</span>
-            <span>Representation Learning</span>
-          </div>
-
-          <div class="edu-timeline">
-            <h3>Education</h3>
-            <div class="edu-item">
-              <div class="edu-year">2022–2026</div>
-              <div class="edu-body">
-                <strong>PhD, Information Systems (AI/ML)</strong>
-                <span>University of Maryland Baltimore County, USA</span>
-                <em>Thesis: Advanced AI Techniques for Atmospheric Cloud and Aerosol Properties Retrievals from Satellite Observations</em>
-              </div>
-            </div>
-            <div class="edu-item">
-              <div class="edu-year">2022–2024</div>
-              <div class="edu-body">
-                <strong>MS, Information Systems (AI/ML)</strong>
-                <span>University of Maryland Baltimore County, USA</span>
-              </div>
-            </div>
-            <div class="edu-item">
-              <div class="edu-year">2019–2021</div>
-              <div class="edu-body">
-                <strong>MS, Image Processing & Computer Vision (Erasmus Mundus)</strong>
-                <span>University of Bordeaux · Univ. Autónoma de Madrid · Pázmány Péter Catholic University</span>
-              </div>
-            </div>
-            <div class="edu-item">
-              <div class="edu-year">2013–2017</div>
-              <div class="edu-body">
-                <strong>BS, Electrical, Electronic & Communication Engineering</strong>
-                <span>Military Institute of Science and Technology, Bangladesh</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- RESEARCH -->
-  <section id="research">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-num">02</span>
-        <h2 class="section-title">Research</h2>
-      </div>
-      <div class="research-grid">
-
-        <div class="research-card featured">
-          <div class="rc-accent"></div>
-          <span class="rc-tag">Foundation Models · NASA PACE</span>
-          <h3>HyperFM: Hyperspectral Foundation Model</h3>
-          <p>Developing compact, parameter-efficient foundation models for hyperspectral satellite data using spectral grouping and representation compression. Enables scalable Earth observation with physical consistency.</p>
-          <div class="rc-badges"><a href="https://github.com/umbc-sanjaylab/HyperFM" target="_blank" class="rc-link">CVPR 2026 →</a><a href="http://arxiv.org/abs/2605.00678" target="_blank" class="rc-link">IGARSS 2026 →</a><span>Funded</span></div>
-        </div>
-
-        <div class="research-card featured">
-          <div class="rc-accent"></div>
-          <span class="rc-tag">Deep Learning · Atmospheric Science</span>
-          <h3>Cloud Property Retrieval with Attention Models</h3>
-          <p>Designed attention-based and generative architectures (Transformers, UNets, Diffusion Models) to solve atmospheric inverse problems, studying robustness under multi-angle geometry and 3D radiative effects.</p>
-          <div class="rc-badges"><a href="https://ieeexplore.ieee.org/abstract/document/11243208" target="_blank" class="rc-link">IGARSS 2025 →</a><a href="https://www.mdpi.com/2072-4292/18/11/1755" target="_blank" class="rc-link">Remote Sens. 2026 →</a><a href="https://ieeexplore.ieee.org/abstract/document/11084695" target="_blank" class="rc-link">ICIP 2025 →</a><a href="https://ieeexplore.ieee.org/abstract/document/10642706" target="_blank" class="rc-link">IGARSS 2024 →</a><span>NASA ACCESS Funded</span></div>
-        </div>
-
-        <div class="research-card">
-          <div class="rc-accent"></div>
-          <span class="rc-tag">Trustworthy AI · Security</span>
-          <h3>Security of Biomedical LLMs</h3>
-          <p>Surveying threats, defenses, and open challenges in the security landscape of large language models applied to biomedical domains.</p>
-          <div class="rc-badges"><span>HotSoS 2026</span></div>
-        </div>
-
-        <div class="research-card">
-          <div class="rc-accent"></div>
-          <span class="rc-tag">Federated Learning · NLP</span>
-          <h3>Adversarial Federated Learning for ASR</h3>
-          <p>Investigated robustness of federated learning under adversarial attacks for automatic speech recognition, studying privacy risks in distributed model training.</p>
-          <div class="rc-badges"><span>ARL Collaboration</span></div>
-        </div>
-
-        <div class="research-card">
-          <div class="rc-accent"></div>
-          <span class="rc-tag">Self-Supervised Learning · Medical Imaging</span>
-          <h3>SSL for Medical Image Classification</h3>
-          <p>Built a self-supervised framework for skin cancer classification and designed explainable AI methods to interpret CNN representations and decision patterns.</p>
-          <div class="rc-badges"><span>UAM VPU Lab</span></div>
-        </div>
-
-        <div class="research-card">
-          <div class="rc-accent"></div>
-          <span class="rc-tag">Open Source · NASA ACCESS</span>
-          <h3>NASA Research Software Contribution</h3>
-          <p>Contributor to NASA-funded open-source research software for operational satellite analytics, with packages released through the NASA ACCESS program.</p>
-          <div class="rc-badges"><a href="https://software.nasa.gov/software/GSC-19108-1" target="_blank" class="rc-link">NASA Software →</a></div>
-        </div>
-
-      </div>
-
-      <div class="skills-row">
-        <h3>Technical Skills</h3>
-        <div class="skills-grid">
-          <div class="skill-group">
-            <h4>ML & AI</h4>
-            <p>PyTorch · GANs · Diffusion Models · Transformers · CNNs · UNets · LLMs · Self-Supervised Learning · Foundation Models · Explainable AI</p>
-          </div>
-          <div class="skill-group">
-            <h4>Statistical Learning</h4>
-            <p>Regression · Classification · Regularization · Model Selection · Bias-Variance Tradeoff · Evaluation Metrics</p>
-          </div>
-          <div class="skill-group">
-            <h4>Scientific Computing</h4>
-            <p>High-Dimensional Data Modeling · Multimodal Data Fusion · Representation Learning · HPC Clusters · Multi-GPU Training</p>
-          </div>
-          <div class="skill-group">
-            <h4>Infrastructure</h4>
-            <p>GitHub · Reproducible Pipelines · NASA ACCESS Program · Open-Source Research Software</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PUBLICATIONS -->
-  <section id="publications">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-num">03</span>
-        <h2 class="section-title">Publications</h2>
-      </div>
-
-      <div class="pub-filter">
-        <button class="pf-btn active" data-filter="all">All</button>
-        <button class="pf-btn" data-filter="conference">Conferences</button>
-        <button class="pf-btn" data-filter="journal">Journals</button>
-        <button class="pf-btn" data-filter="poster">Posters</button>
-      </div>
-
-      <div class="pub-list" id="pubList">
-
-        <div class="pub-item" data-type="conference">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <span class="pub-venue venue-top">AAAI Fall Symposium Series, Agentic and Trustworthy AI for Health and the Global AI-Ready Nursing Workforce (AT-AI4H-NW 2026)</span>
-            <h4>Do LLM Agents Follow Therapeutic Boundaries? Evaluating Cross-System Drug Substitution Hallucination.</h4>
-            <p class="pub-authors">Aftar Ahmad Sami, Shakib Absar, Shadman Sakib, Iftekhar Ahmed, <strong>Zahid Hassan Tushar</strong></p>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="conference">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <span class="pub-venue">HealthSec'26 Workshop, IEEE Annual Computer Security Applications Conference (ACSAC)</span>
-            <h4>Security of Biomedical Large Language Models: Threats, Defenses, and Open Challenges</h4>
-            <p class="pub-authors"><strong>Zahid Hassan Tushar</strong>, Sanjay Purushotham</p>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="conference">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <span class="pub-venue venue-top">CVPR 2026 (Findings)</span>
-            <h4>HyperFM: An Efficient Hyperspectral Foundation Model with Spectral Grouping</h4>
-            <p class="pub-authors"><strong>Zahid Hassan Tushar</strong>, Sanjay Purushotham</p>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="conference">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <span class="pub-venue">IGARSS 2026</span>
-            <h4>Foundation AI Models for Aerosol Optical Depth Estimation from PACE Satellite Data</h4>
-            <p class="pub-authors"><strong>Zahid Hassan Tushar</strong>, Sanjay Purushotham</p>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="poster">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <span class="pub-venue">HotSoS 2026</span>
-            <h4>Security of Biomedical Large Language Models: Threats, Defenses, and Open Challenges</h4>
-            <p class="pub-authors"><strong>Zahid Hassan Tushar</strong>, Sanjay Purushotham</p>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="conference">
-          <span class="pub-year">2025</span>
-          <div class="pub-body">
-            <span class="pub-venue">ICIP 2025</span>
-            <h4>Cloud Optical Thickness Retrievals Using Angle Invariant Attention Based Deep Learning Models</h4>
-            <p class="pub-authors"><strong>Zahid Hassan Tushar</strong>, Adeleke Ademakinwa, Jianwu Wang, Zhibo Zhang, Sanjay Purushotham</p>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="conference">
-          <span class="pub-year">2025</span>
-          <div class="pub-body">
-            <span class="pub-venue">IGARSS 2025</span>
-            <h4>Joint Cloud Optical Thickness and Cloud Effective Radius Property Retrievals Using Attention-Based Deep Learning Models</h4>
-            <p class="pub-authors"><strong>Zahid Hassan Tushar</strong>, Adeleke Ademakinwa, Jianwu Wang, Zhibo Zhang, Sanjay Purushotham</p>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="journal">
-          <span class="pub-year">2025</span>
-          <div class="pub-body">
-            <span class="pub-venue">EGUsphere</span>
-            <h4>Impacts of the Three-Dimensional Radiative Effects on Cloud Droplet Number Concentration Retrieval and Aerosol Cloud Interaction Analysis</h4>
-            <p class="pub-authors">Adeleke Ademakinwa, Zhibo Zhang, Daniel Miller, Kerry Meyer, Steven Platnick, <strong>Zahid H. Tushar</strong>, Sanjay Purushotham, Jianwu Wang</p>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="conference">
-          <span class="pub-year">2024</span>
-          <div class="pub-body">
-            <span class="pub-venue">IGARSS 2024</span>
-            <h4>CloudUNet: Adapting UNet for Retrieving Cloud Properties</h4>
-            <p class="pub-authors"><strong>Zahid Hassan Tushar</strong>, Adeleke Ademakinwa, Jianwu Wang, Zhibo Zhang, Sanjay Purushotham</p>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="journal">
-          <span class="pub-year">2024</span>
-          <div class="pub-body">
-            <span class="pub-venue">Atmospheric Chemistry and Physics</span>
-            <h4>Influence of Cloud Retrieval Errors due to Three-Dimensional Radiative Effects on Calculations of Broadband Shortwave Cloud Radiative Effect</h4>
-            <p class="pub-authors">Adeleke S. Ademakinwa, <strong>Zahid Hassan Tushar</strong>, Jianyu Zheng, et al.</p>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="conference">
-          <span class="pub-year">2021</span>
-          <div class="pub-body">
-            <span class="pub-venue">ICEEICT 2021</span>
-            <h4>Interpreting and Comparing Convolutional Neural Networks: A Quantitative Approach</h4>
-            <p class="pub-authors"><strong>Zahid Hassan Tushar*</strong>, M. M. Islam*</p>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="poster-section">
-        <h3>Selected Posters & Talks</h3>
-        <ul class="poster-list">
+<body id="top">
+<header><nav aria-label="Main">
+<a class="brand" href="#top">ZHT<span>.</span></a>
+<a href="#research">Research</a><a href="#papers">Publications</a><a href="#background">Background</a><a href="#contact">Contact</a>
+<button id="theme" aria-label="Dark mode" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 14A9 9 0 0 1 10 3a8 8 0 0 0 11 11Z"/></svg></button>
+</nav></header>
+<main>
+<div class="intro">
+<img src="assets/img/profile.jpg" alt="Zahid Hassan Tushar">
+<div>
+<h1>Zahid Hassan Tushar<span>, PhD</span></h1>
+<b>ORISE Postdoctoral Fellow · U.S. Food and Drug Administration</b>
+<p>I build efficient foundation models for scientific imaging. My research spans Earth observation and medical AI, with a focus on how well models work when sensors, clinical sites or data distributions change.</p>
+<p>I earned my PhD in Information Systems at UMBC, advised by Prof. Sanjay Purushotham. At the FDA, I study how the performance of AI-enabled medical devices varies across sites and over time.</p>
+<div class="links"><a href="mailto:ztushar1@umbc.edu">Email</a><a href="https://scholar.google.com/citations?user=c57lt6wAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0002-8231-6767">ORCID</a><a href="https://github.com/ZHTushar23">GitHub</a><a href="https://www.linkedin.com/in/zahid-hassan-tushar-023/">LinkedIn</a></div>
+</div></div>
+<aside>I’m actively seeking <strong>postdoctoral</strong> and <strong>research scientist</strong> positions. <a href="#contact">Get in touch →</a></aside>
+<section id="research"><h2>Selected research</h2>
+<article>
+<a href="assets/img/hyper.png"><img src="assets/img/hyper.png" alt="HyperFM model diagram, enlarged on click"></a>
+<div><small>CVPR Findings · 2026</small>
+<h3>HyperFM: An Efficient Hyperspectral Foundation Model with Spectral Grouping</h3>
+<p>Satellite instruments record hundreds of wavelengths per pixel. I grouped related bands and compressed the transformer layers to build a 32-million-parameter model that outperformed larger hyperspectral models on four regression tasks.</p>
+<div class="links"><a href="https://openaccess.thecvf.com/content/CVPR2026F/papers/Tushar_HyperFM_A_Efficient_Hyperspectral_Foundation_Model_with_Spectral_Grouping_CVPRF_2026_paper.pdf">Paper ↗</a><a href="https://github.com/umbc-sanjaylab/HyperFM">Code ↗</a></div></div>
+</article>
+<article>
+<a href="assets/img/aod.png"><img src="assets/img/aod.png" alt="Aerosol optical depth retrieval figure, enlarged on click"></a>
+<div><small>IGARSS · 2026</small>
+<h3>Foundation AI Models for Aerosol Optical Depth Estimation from PACE Satellite Data</h3>
+<p>How much light do atmospheric particles block? Our vision transformer uses neighboring pixels and groups of wavelengths to estimate aerosol optical depth. On NASA PACE observations, it reduced mean squared error by 62% against the foundation model baseline.</p>
+<a href="https://arxiv.org/abs/2605.00678">Paper ↗</a></div>
+</article>
+<h3>Other projects</h3>
+<p>I contributed to <a href="https://software.nasa.gov/software/GSC-19108-1">NASA ACCESS research software</a> for satellite analysis and built a <a href="https://github.com/ZHTushar23/PDF_infoExtractor/">local PDF extraction tool</a> for working with documents offline.</p>
+</section>
+<section id="papers"><h2>Publications</h2>
+<div class="paper">
+<small>2026 · AAAI Fall Symposium · AT-AI4H-NW</small>
+<h3>Do LLM Agents Follow Therapeutic Boundaries? Evaluating Cross-System Drug Substitution Hallucination.</h3>
+Aftar Ahmad Sami, Shakib Absar, Shadman Sakib, Iftekhar Ahmed, <strong>Zahid Hassan Tushar</strong>
+</div>
+<div class="paper">
+<small>2026 · HealthSec at ACSAC · Also presented at HotSoS</small>
+<h3><a href="https://coeit.umbc.edu/2026-talks-poster-sessions/">Security of Biomedical Large Language Models: Threats, Defenses, and Open Challenges</a></h3>
+<strong>Zahid Hassan Tushar</strong>, Sanjay Purushotham
+</div>
+<div class="paper">
+<small>2026 · CVPR Findings</small>
+<h3><a href="https://openaccess.thecvf.com/content/CVPR2026F/papers/Tushar_HyperFM_A_Efficient_Hyperspectral_Foundation_Model_with_Spectral_Grouping_CVPRF_2026_paper.pdf">HyperFM: An Efficient Hyperspectral Foundation Model with Spectral Grouping</a></h3>
+<strong>Zahid Hassan Tushar</strong>, Sanjay Purushotham
+</div>
+<div class="paper">
+<small>2026 · IGARSS</small>
+<h3><a href="https://arxiv.org/abs/2605.00678">Foundation AI Models for Aerosol Optical Depth Estimation from PACE Satellite Data</a></h3>
+<strong>Zahid Hassan Tushar</strong>, Sanjay Purushotham
+</div>
+<div class="paper">
+<small>2026 · Remote Sensing</small>
+<h3><a href="https://doi.org/10.3390/rs18111755">A Comprehensive Study of Estimating Atmospheric Cloud Microphysical Properties Using Deep Learning Techniques</a></h3>
+<strong>Zahid Hassan Tushar</strong>, Adeleke Ademakinwa, Jianwu Wang, Zhibo Zhang, Sanjay Purushotham
+</div>
+<div class="paper">
+<small>2026 · Atmospheric Chemistry and Physics</small>
+<h3><a href="https://acp.copernicus.org/articles/26/11449/2026/">Impacts of the three-dimensional radiative effects on cloud droplet number concentration retrieval and regression-based albedo susceptibility estimates</a></h3>
+Adeleke Ademakinwa, Zhibo Zhang, Daniel Miller, Kerry Meyer, Steven Platnick, <strong>Zahid H. Tushar</strong>, Sanjay Purushotham, Jianwu Wang
+</div>
+<div class="paper">
+<small>2025 · ICIP</small>
+<h3><a href="https://ieeexplore.ieee.org/document/11084695">Cloud Optical Thickness Retrievals Using Angle Invariant Attention Based Deep Learning Models</a></h3>
+<strong>Zahid Hassan Tushar</strong>, Adeleke Ademakinwa, Jianwu Wang, Zhibo Zhang, Sanjay Purushotham
+</div>
+<div class="paper">
+<small>2025 · IGARSS</small>
+<h3><a href="https://ieeexplore.ieee.org/document/11243208">Joint Cloud Optical Thickness and Cloud Effective Radius Property Retrievals Using Attention-Based Deep Learning Models</a></h3>
+<strong>Zahid Hassan Tushar</strong>, Adeleke Ademakinwa, Jianwu Wang, Zhibo Zhang, Sanjay Purushotham
+</div>
+<div class="paper">
+<small>2024 · IGARSS</small>
+<h3><a href="https://ieeexplore.ieee.org/document/10642706">CloudUNet: Adapting UNet for Retrieving Cloud Properties</a></h3>
+<strong>Zahid Hassan Tushar</strong>, Adeleke Ademakinwa, Jianwu Wang, Zhibo Zhang, Sanjay Purushotham
+</div>
+<div class="paper">
+<small>2024 · Atmospheric Chemistry and Physics</small>
+<h3><a href="https://acp.copernicus.org/articles/24/3093/2024/">Influence of Cloud Retrieval Errors due to Three-Dimensional Radiative Effects on Calculations of Broadband Shortwave Cloud Radiative Effect</a></h3>
+Adeleke S. Ademakinwa, <strong>Zahid Hassan Tushar</strong>, Jianyu Zheng, et al.
+</div>
+<div class="paper">
+<small>2021 · ICEEICT</small>
+<h3><a href="https://doi.org/10.1109/ICEEICT53905.2021.9667854">Interpreting and Comparing Convolutional Neural Networks: A Quantitative Approach</a></h3>
+<strong>Zahid Hassan Tushar*</strong>, M. M. Islam*
+</div>
+<details><summary>Posters &amp; talks</summary>
+<ul class="poster-list">
           <li><span class="p-venue">CVPR Workshop 2025</span> View-Invariant Cloud-Attention Network for Retrieval of Atmospheric Cloud Microphysical Properties</li>
           <li><span class="p-venue">AGU 2024</span> Joint Cloud Optical Thickness and Cloud Effective Radius Retrievals Using Attention-Based Deep Learning</li>
           <li><span class="p-venue">AGU 2024</span> Influence of Three-Dimensional Radiative Effects on Cloud Droplet Number Concentration Retrievals</li>
           <li><span class="p-venue">AMS 2024</span> Radiative Closure Studies of How Cloud Property Retrieval Errors Influence Broadband Cloud Radiative Effects</li>
           <li><span class="p-venue">ARL 2022</span> A Study of Federated Adversarial Learning for Automatic Speech Recognition</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- TEACHING -->
-  <section id="teaching">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-num">04</span>
-        <h2 class="section-title">Teaching & Service</h2>
-      </div>
-      <div class="teaching-grid">
-        <div class="teaching-block">
-          <h3>Teaching Interests</h3>
-          <p>Generative AI · Machine Learning · Data Science · Deep Learning · Data Visualization · Python Programming · AI for Scientific Discovery · Trustworthy AI · Federated Learning</p>
-        </div>
-        <div class="teaching-block">
-          <h3>Past Teaching (MIST, 2017–2019)</h3>
-          <p>Signals & Systems · Electronic Engineering · Electrical Machines · Digital Signal Processing Lab · Communication Systems Lab · Digital Electronics Lab</p>
-        </div>
-        <div class="teaching-block">
-          <h3>Mentoring</h3>
-          <p>Mentored undergraduate and K–12 students in AI research projects at UMBC. Supervised laboratory instruction and undergraduate research at MIST.</p>
-        </div>
-        <div class="teaching-block">
-          <h3>Awards & Grants</h3>
-          <ul class="award-list">
-            <li>🏆 UMBC COEIT Summer Project Award 2025 ($5,000)</li>
-            <li>🏆 Doctoral Poster Award, COEIT Research Day 2024 & 2025</li>
-            <li>✈ IGARSS Travel Grant 2025</li>
-            <li>✈ UMBC IS Travel Grants 2024, 2025</li>
-            <li>✈ UMBC GSA Professional Development Grants 2024, 2025</li>
-            <li>🎓 Erasmus Mundus Joint Master's Scholarship 2019–2021</li>
-            <li>🥇 MIST Medal for Academic Excellence 2016</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-num">05</span>
-        <h2 class="section-title">Projects</h2>
-      </div>
-      <div class="research-grid">
-
-        <div class="research-card">
-          <div class="rc-accent"></div>
-          <span class="rc-tag">LLM · PDF · Open Source</span>
-          <h3>PDF Information Extractor</h3>
-          <p>Extract information from PDF files, store as JSON/YAML, and chat about the content using a free local LLM — no API key required.</p>
-          <div class="rc-badges"><a href="https://github.com/ZHTushar23/PDF_infoExtractor/" target="_blank" class="rc-link">GitHub →</a></div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="section-inner">
-      <div class="contact-grid">
-        <div class="contact-text">
-          <span class="section-num">06</span>
-          <h2 class="section-title">Get in Touch</h2>
-          <p>I am actively seeking <strong>Postdoctoral</strong> and <strong>Assistant Professor</strong> positions starting 2026. I welcome inquiries about research collaborations, speaking invitations, and faculty opportunities.</p>
-          <div class="contact-links">
-            <a href="mailto:ztushar1@umbc.edu" class="contact-item">
-              <span class="ci-icon">✉</span>
-              <span>ztushar1@umbc.edu</span>
-            </a>
-            <a href="https://www.linkedin.com/in/zahid-hassan-tushar-023/" target="_blank" class="contact-item">
-              <span class="ci-icon">in</span>
-              <span>LinkedIn</span>
-            </a>
-            <a href="https://github.com/ZHTushar23" target="_blank" class="contact-item">
-              <span class="ci-icon">⌥</span>
-              <span>GitHub</span>
-            </a>
-          </div>
-        </div>
-        <div class="contact-card">
-          <p class="cc-label">Current Position</p>
-          <p class="cc-role">PhD</p>
-          <p class="cc-org">University of Maryland Baltimore County</p>
-          <p class="cc-dept">Department of Information Systems</p>
-          <div class="cc-divider"></div>
-          <p class="cc-label">Advisor</p>
-          <p class="cc-adv">Prof. Sanjay Purushotham</p>
-          <div class="cc-divider"></div>
-          <p class="cc-label">Graduation</p>
-          <p class="cc-adv">Fall 2026</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="footer-inner">
-      <span>© 2026 Zahid Hassan Tushar</span>
-      <span class="footer-sep">·</span>
-      <span>Built with ♥ in Baltimore, MD</span>
-      <span class="footer-sep">·</span>
-      <a href="https://www.ieee.org/" target="_blank">IEEE</a>
-      <span class="footer-sep">·</span>
-      <a href="https://www.agu.org/" target="_blank">AGU</a>
-    </div>
-  </footer>
-
-  <script src="assets/js/main.js"></script>
-  <!-- Theme toggle: must be after DOM is rendered -->
-  <script>
-    document.getElementById('theme-toggle').addEventListener('click', () => {
-      const html = document.documentElement;
-      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      html.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-    });
-  </script>
-  
+        </ul></details>
+</section>
+<section id="background"><h2>News &amp; background</h2>
+<p><b>Oct 2026</b> · I joined the FDA as an ORISE postdoctoral fellow in Silver Spring, Maryland.</p>
+<p><b>Jun–Aug 2026</b> · As a research scientist at ImagoAI, I developed hyperspectral foundation models for agricultural imaging.</p>
+<h3>Education</h3>
+<ul>
+<li>PhD in Information Systems, AI/ML · UMBC, 2026</li>
+<li>MS in Information Systems · UMBC, 2024</li>
+<li>Erasmus Mundus MS in Image Processing and Computer Vision · University of Bordeaux, Universidad Autónoma de Madrid and Pázmány Péter Catholic University, 2021</li>
+<li>BS in Electrical, Electronic and Communication Engineering · Military Institute of Science and Technology, Bangladesh, 2017</li>
+</ul>
+<h3>Teaching &amp; mentoring</h3>
+<p>At UMBC, I mentored undergraduate and K–12 students on AI research projects. At MIST (2017–2019), I taught signals and systems, electronics and electrical machines, led labs in digital signal processing and communications, and supervised undergraduate research.</p>
+<h3>Awards &amp; grants</h3>
+<ul><li>UMBC COEIT Summer Project Award ($5,000), 2025</li>
+<li>COEIT Research Day Doctoral Poster Award, 2024 and 2025</li>
+<li>IGARSS Travel Grant, 2025 · UMBC IS and GSA grants, 2024 and 2025</li>
+<li>Erasmus Mundus Joint Master’s Scholarship, 2019–2021</li>
+<li>MIST Medal for Academic Excellence, 2016</li></ul></section>
+<section id="contact"><h2>Contact</h2>
+<p>For postdoctoral opportunities, research scientist positions or collaborations, email me at <a href="mailto:ztushar1@umbc.edu">ztushar1@umbc.edu</a>.</p></section>
+</main>
+<script>
+const toggle = document.querySelector('#theme')
+setTheme(document.documentElement.dataset.theme || 'light')
+toggle.onclick = () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'
+  setTheme(next)
+  try { localStorage.setItem('theme', next) } catch {}
+}
+</script>
 </body>
 </html>
